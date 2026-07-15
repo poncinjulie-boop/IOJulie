@@ -1,0 +1,35 @@
+projects:
+  - id: investing_system
+    name: Investing System
+    path: C:\Investing_System
+    domain: money
+
+    status: active
+    health: at_risk
+    priority: critical
+
+    objective: >
+      Construire un système fiable d’analyse, de décision et de suivi
+      des stratégies momentum et options.
+
+    current_focus: >
+      Fiabiliser les montants en euros et en dollars avant l’arbitrage momentum.
+
+    next_action: >
+      Diagnostiquer les conversions EUR/USD et les calculs de valorisation.
+
+    blocker: >
+      Les montants affichés ne sont pas encore suffisamment fiables
+      pour exécuter l’arbitrage sans vérification manuelle.
+
+    leverage_score: 5
+    urgency_score: 5
+    risk_reduction_score: 5
+    estimated_hours: 2
+
+    automation_level: assisted
+    target_automation_level: mostly_automated
+
+    repository:
+      type: git
+      branch: main

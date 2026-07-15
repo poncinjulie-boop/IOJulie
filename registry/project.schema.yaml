@@ -1,0 +1,40 @@
+required_fields:
+  - id
+  - name
+  - path
+  - domain
+  - status
+  - health
+  - priority
+  - objective
+  - current_focus
+  - next_action
+
+allowed_values:
+  status:
+    - idea
+    - planned
+    - active
+    - paused
+    - blocked
+    - completed
+    - archived
+
+  health:
+    - healthy
+    - at_risk
+    - blocked
+    - unknown
+
+  priority:
+    - critical
+    - high
+    - medium
+    - low
+
+  automation_level:
+    - manual
+    - assisted
+    - partly_automated
+    - mostly_automated
+    - autonomous
